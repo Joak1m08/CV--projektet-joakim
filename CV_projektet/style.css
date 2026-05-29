@@ -1,0 +1,161 @@
+/* ========== NAVBAR ========== */
+.menu {
+    display: flex; /* Lägger knapparna på en rad */
+    gap: 25px; /* Avstånd mellan knapparna */
+    padding: 15px; /* Luft runt hela navbaren */
+    justify-content: space-around; /* Sprider ut knapparna jämnt */
+}
+
+/* Hover-effekt på navbar-länkar */
+.menu a:hover {
+  background-color: #1a3c5e; /* Bakgrundsfärg när man håller musen över */
+  transition: 0.3s; /* Gör att färgbytet sker mjukt på 0.3 sekunder */
+}
+
+/* ========== NAVBAR KNAPPAR ========== */
+#A {
+    background-color: #1a3c5e; /* Mörkblå bakgrundsfärg */
+    color: white; /* Vit text */
+    padding: 10px 20px; /* Luft inuti knappen - 10px uppe/nere, 20px höger/vänster */
+}
+
+#B {
+    background-color: #1a3c5e;
+    color: white;
+    padding: 10px 20px;
+}
+
+#C {
+    background-color: #1a3c5e;
+    color: white;
+    padding: 10px 20px;
+}
+
+#D {
+    background-color: #1a3c5e;
+    color: white;
+    padding: 10px 20px;
+}
+
+/* ========== PROFILSEKTION (bild + namn) ========== */
+.profil {
+    display: flex; /* Lägger bild och namn bredvid varandra */
+    align-items: center; /* Centrerar dem vertikalt */
+    gap: 390px; /* Avstånd mellan bild och namn */
+    white-space: nowrap; /* Hindrar texten från att brytas till ny rad */
+}
+
+/* ========== GENERELL BODY-STYLING ========== */
+body {
+  background-color: #f4f6f9; /* Ljusgrå bakgrundsfärg på hela sidan */
+  font-family: Arial, sans-serif; /* Typsnittet som används på hela sidan */
+}
+
+/* ========== INFO-BOX (språk & snabbfakta) ========== */
+.info {
+  border: 2px solid black; /* Svart ram runt boxen, 2px tjock */
+  border-radius: 8px; /* Rundade hörn på boxen */
+  padding: 15px; /* Luft inuti boxen */
+  max-width: 400px; /* Boxen blir max 400px bred */
+  margin-bottom: 15px; /* Avstånd nedanför boxen */
+}
+
+/* Extra luft ovanför element */
+#luft {
+    margin-top: 20px; /* Avstånd ovanför elementet */
+}
+
+/* ========== MÅL-BOX ========== */
+.mål {
+  border: 2px solid black; /* Svart ram runt boxen, 2px tjock */
+  border-radius: 8px; /* Rundade hörn på boxen */
+  padding: 15px; /* Luft inuti boxen */
+  max-width: 600px; /* Boxen blir max 600px bred */
+}
+
+/* ========== SKOLBILDER ========== */
+.Skolbilder {
+    display: flex; /* Lägger bilderna bredvid varandra */
+    align-items: center; /* Centrerar bilderna vertikalt */
+    gap: 20px; /* Avstånd mellan bilderna */
+    margin: 20px 0; /* Luft ovanför och nedanför bilderna */
+    width: 200px;
+    height: 150px;
+}
+
+/* ========== TABELL ========== */
+table {
+  border-collapse: collapse; /* Tar bort dubbla linjer mellan celler */
+  width: 700px; /* Tabellens bredd */
+  margin-top: 20px; /* Luft ovanför tabellen */
+  width: 600px;
+}
+
+/* Padding och border på alla celler */
+td, th {
+  padding: 8px 12px; /* Luft inuti varje cell - 8px uppe/nere, 12px höger/vänster */
+  border: 1px solid #ccc; /* Ljusgrå ram runt varje cell */
+  text-align: left; /* Texten är vänsterjusterad */
+}
+
+/* Rubrikrad - mörkblå med vit text */
+th {
+  background-color: #1a3c5e; /* Mörkblå bakgrund på rubrikraden */
+  color: white; /* Vit text på rubrikraden */
+  text-align: center; /* Centrerad text i rubriken */
+}
+
+/* Varannan rad får ljusblå bakgrund för läsbarhet */
+tr:nth-child(even) {
+  background-color: #f0f4f8; /* Ljusblå bakgrund på varannan rad */
+}
+
+.tabeller {
+  display: flex; /* Lägger tabellerna bredvid varandra */
+  gap: 30px; /* Avstånd mellan tabellerna */
+  align-items: flex-start; /* Tabellerna börjar på samma höjd överst */
+  margin-top: 30px; /* Luft ovanför tabellerna */
+}
+
+.form {
+  display: flex; /* Staplar fälten vertikalt */
+  flex-direction: column; /* Gör så elementen hamnar under varandra */
+  gap: 8px; /* Avstånd mellan varje fält */
+  max-width: 350px; /* Formuläret blir max 350px brett */
+  margin-top: 15px; /* Luft ovanför formuläret */
+
+}
+
+form input {
+  padding: 8px; /* Luft inuti varje fält */
+  border: 1px solid #ccc; /* Ljusgrå ram runt fälten */
+  border-radius: 4px; /* Lätt rundade hörn */
+  display: block; /* Gör så label hamnar på egen rad */
+}
+
+form button {
+  background-color: #1a3c5e; /* Mörkblå bakgrund på knappen */
+  color: white; /* Vit text på knappen */
+  padding: 8px; /* Luft inuti knappen */
+  border: none; /* Tar bort standard-ramen på knappen */
+  border-radius: 4px; /* Lätt rundade hörn */
+  cursor: pointer; /* Muspekaren blir en hand när man håller över */
+}
+
+/* ========== INTRESSEN-TAGGAR ========== */
+.intresselistan {
+  list-style: none; /* Tar bort prickarna */
+  padding: 0; /* Tar bort standard-indrag */
+  display: flex; /* Lägger taggarna på rad */
+  flex-wrap: wrap; /* Går till ny rad om det behövs */
+  gap: 10px; /* Avstånd mellan taggarna */
+  margin-top: 10px; /* Luft ovanför listan */
+}
+
+.intresselistan li {
+  background-color: #1a3c5e; /* Mörkblå bakgrund - matchar resten av sidan */
+  color: white; /* Vit text */
+  padding: 6px 14px; /* Luft inuti taggen - 6px uppe/nere, 14px höger/vänster */
+  border-radius: 20px; /* Rundade hörn så det ser ut som taggar */
+  font-size: 0.95rem; /* Lite mindre text än standard */
+}
